@@ -1,0 +1,2 @@
+# Closercare - functional documentation
+
