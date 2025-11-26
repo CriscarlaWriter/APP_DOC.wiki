@@ -15,13 +15,15 @@ All sections brings at the bottom, the buttons of previous/next allows the user 
 ![alt](https://github.com/CriscarlaWriter/APP_DOC/blob/main/Closer2.png)
 
 # Section 3
-* The third section shows the professionals on-line, with a 6 columns table available to list the data: professional, treatment, data login, data check-in, timing and details icon.
+* The third section shows the professionals on-line, with a 6 columns table available to list the data: professional, treatment, data login, data check-in, timing and details icon. 
+![alt](https://github.com/CriscarlaWriter/APP_DOC/blob/main/Closer3.png)
 
 
 # Section 4
 
+![alt]( )
 # Section 5
-
+![alt]( )
 # Section 6
-
+![alt]( )
 # Section 7
