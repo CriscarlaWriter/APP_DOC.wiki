@@ -35,5 +35,6 @@ The sixth section shows the professionals birthdate of the month, with a 4 colum
 
 # Navigation Pane
 A side bar brings a navigation pane with the user information at the top and a menu with:  admin panel, treatments, operation monitoring, scaling, family, professionals, financing, money charging, patients, general reports, register, other services, agenda, groups and permissions.
+
 ![alt](https://github.com/CriscarlaWriter/APP_DOC/blob/main/Closer7.png)
 
